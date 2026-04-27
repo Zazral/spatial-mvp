@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "obj-001",
+        "object_type": "territory",
+        "source_name": "manual_test",
+        "name": "Тестовая территория 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [37.6176, 55.7558]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "obj-002",
+        "object_type": "infrastructure",
+        "source_name": "manual_test",
+        "name": "Тестовый объект 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [37.6200, 55.7510]
+      }
+    }
+  ]
+}

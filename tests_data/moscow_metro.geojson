@@ -1,0 +1,4901 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Авиамоторная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Авиамоторная",
+        "name_en": "Aviamotornaya",
+        "line_uid": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7191,
+          55.7524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Авиамоторная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Авиамоторная",
+        "name_en": "Aviamotornaya",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.718611,
+          55.753055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Автозаводская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Автозаводская",
+        "name_en": "Avtozavodskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6576,
+          55.7074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Автозаводская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Автозаводская",
+        "name_en": "Avtozavodskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6636,
+          55.7066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Академическая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Академическая",
+        "name_en": "Akademicheskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5733,
+          55.6877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Александровский сад",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Александровский сад",
+        "name_en": "Aleksandrovsky Sad",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6085,
+          55.7525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Алексеевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Алексеевская",
+        "name_en": "Alekseyevskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.639,
+          55.8088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Алма-Атинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Алма-Атинская",
+        "name_en": "Alma-Atinskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.766,
+          55.6326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Алтуфьево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Алтуфьево",
+        "name_en": "Altufyevo",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.587,
+          55.898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Андроновка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Андроновка",
+        "name_en": "Andronovka",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.738,
+          55.7473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Аннино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Аннино",
+        "name_en": "Annino",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5966,
+          55.5828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Арбатская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Арбатская",
+        "name_en": "Arbatskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6061,
+          55.7522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Арбатская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Арбатская",
+        "name_en": "Arbatskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6007,
+          55.7518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Аэропорт",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Аэропорт",
+        "name_en": "Aeroport",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5329,
+          55.8003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бабушкинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бабушкинская",
+        "name_en": "Babushkinskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6644,
+          55.8694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Багратионовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Багратионовская",
+        "name_en": "Bagrationovskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4977,
+          55.7438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Балтийская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Балтийская",
+        "name_en": "Baltiyskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4965,
+          55.8259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Баррикадная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Баррикадная",
+        "name_en": "Barrikadnaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5795,
+          55.7612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бауманская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бауманская",
+        "name_en": "Baumanskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6806,
+          55.773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Беговая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Беговая",
+        "name_en": "Begovaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5468,
+          55.7738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Белокаменная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Белокаменная",
+        "name_en": "Belokamennaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7018,
+          55.8298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Беломорская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Беломорская",
+        "name_en": "Belomorskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.476388,
+          55.865833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Белорусская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Белорусская",
+        "name_en": "Belorusskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5835,
+          55.7767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Белорусская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Белорусская",
+        "name_en": "Belorusskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5844,
+          55.7764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Беляево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Беляево",
+        "name_en": "Belyayevo",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5257,
+          55.6428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бибирево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бибирево",
+        "name_en": "Bibirevo",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6034,
+          55.8838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Библиотека им. Ленина",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Библиотека им. Ленина",
+        "name_en": "Biblioteka Imeni Lenina",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61,
+          55.7512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Битцевский парк",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Битцевский парк",
+        "name_en": "Bittsevsky Park",
+        "line_uid": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5562,
+          55.6004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Борисово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Борисово",
+        "name_en": "Borisovo",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7436,
+          55.6334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Боровицкая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Боровицкая",
+        "name_en": "Borovitskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6072,
+          55.7511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Боровское шоссе",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Боровское шоссе",
+        "name_en": "Borovskoye Shosse",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.370186,
+          55.647672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ботанический сад",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ботанический сад",
+        "name_en": "Botanichesky Sad",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6383,
+          55.8449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ботанический сад",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ботанический сад",
+        "name_en": "Botanichesky Sad",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6383,
+          55.8456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Братиславская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Братиславская",
+        "name_en": "Bratislavskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7505,
+          55.6597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бульвар адмирала Ушакова",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бульвар адмирала Ушакова",
+        "name_en": "Bulvar Admirala Ushakova",
+        "line_uid": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.543,
+          55.5455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бульвар Дмитрия Донского",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бульвар Дмитрия Донского",
+        "name_en": "Bulvar Dmitriya Donskogo",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5769,
+          55.5693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бульвар Рокоссовского",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бульвар Рокоссовского",
+        "name_en": "Bulvar Rokossovskogo",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7342,
+          55.8148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бульвар Рокоссовского",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бульвар Рокоссовского",
+        "name_en": "Bulvar Rokossovskogo",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7373,
+          55.8172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бунинская аллея",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бунинская аллея",
+        "name_en": "Buninskaya Alleya",
+        "line_uid": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5158,
+          55.538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Бутырская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Бутырская",
+        "name_en": "Butyrskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.602328,
+          55.813577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "ВДНХ",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "ВДНХ",
+        "name_en": "VDNKh",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6411,
+          55.8211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Варшавская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Варшавская",
+        "name_en": "Varshavskaya",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6194,
+          55.6533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Верхние Котлы",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Верхние Котлы",
+        "name_en": "Verkhniye Kotly",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6193,
+          55.6902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Верхние Лихоборы",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Верхние Лихоборы",
+        "name_en": "Verkhniye Likhobory",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.561111,
+          55.855833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Владыкино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Владыкино",
+        "name_en": "Vladykino",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5899,
+          55.8473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Владыкино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Владыкино",
+        "name_en": "Vladykino",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5926,
+          55.8474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Водный стадион",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Водный стадион",
+        "name_en": "Vodny Stadion",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4867,
+          55.8398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Войковская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Войковская",
+        "name_en": "Voykovskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.498,
+          55.819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Волгоградский проспект",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Волгоградский проспект",
+        "name_en": "Volgogradsky Prospekt",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6869,
+          55.7253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Волжская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Волжская",
+        "name_en": "Volzhskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.753,
+          55.6909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Волоколамская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Волоколамская",
+        "name_en": "Volokolamskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3822,
+          55.8354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Воробьёвы горы",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Воробьёвы горы",
+        "name_en": "Vorobyovy Gory",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5592,
+          55.7103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Выставочная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Выставочная",
+        "name_en": "Vystavochnaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5408,
+          55.7502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Выставочный центр",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Выставочный центр",
+        "name_en": "Vystavochny Tsentr",
+        "line_uid": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6383,
+          55.824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Выхино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Выхино",
+        "name_en": "Vykhino",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8181,
+          55.7156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Говорово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Говорово",
+        "name_en": "Govorovo",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.417392,
+          55.659531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Деловой центр",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Деловой центр",
+        "name_en": "Delovoy Tsentr",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5391,
+          55.7489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Деловой центр",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Деловой центр",
+        "name_en": "Delovoy Tsentr",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.532,
+          55.7476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Динамо",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Динамо",
+        "name_en": "Dinamo",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.558,
+          55.7897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Дмитровская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Дмитровская",
+        "name_en": "Dmitrovskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5817,
+          55.8069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Добрынинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Добрынинская",
+        "name_en": "Dobryninskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6243,
+          55.7291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Домодедовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Домодедовская",
+        "name_en": "Domodedovskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7186,
+          55.6108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Достоевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Достоевская",
+        "name_en": "Dostoyevskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6151,
+          55.7816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Дубровка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Дубровка",
+        "name_en": "Dubrovka",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.676,
+          55.7186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Дубровка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Дубровка",
+        "name_en": "Dubrovka",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6781,
+          55.7127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Жулебино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Жулебино",
+        "name_en": "Zhulebino",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8563,
+          55.6855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "ЗИЛ",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "ЗИЛ",
+        "name_en": "ZIL",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6483,
+          55.6983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Зорге",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Зорге",
+        "name_en": "Zorge",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5045,
+          55.7878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Зябликово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Зябликово",
+        "name_en": "Zyablikovo",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7453,
+          55.6124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Измайлово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Измайлово",
+        "name_en": "Izmaylovo",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7434,
+          55.7896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Измайловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Измайловская",
+        "name_en": "Izmaylovskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7814,
+          55.7878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Калужская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Калужская",
+        "name_en": "Kaluzhskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5455,
+          55.6584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Калужская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Калужская",
+        "name_en": "Kaluzhskaya",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5405,
+          55.6571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кантемировская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кантемировская",
+        "name_en": "Kantemirovskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6564,
+          55.6358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Каховская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Каховская",
+        "name_en": "Kakhovskaya",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5983,
+          55.653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Каширская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Каширская",
+        "name_en": "Kashirskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6487,
+          55.6551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Киевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Киевская",
+        "name_en": "Kiyevskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5645,
+          55.7442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Киевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Киевская",
+        "name_en": "Kiyevskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5655,
+          55.7436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Киевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Киевская",
+        "name_en": "Kiyevskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5644,
+          55.7446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Китай-город",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Китай-город",
+        "name_en": "Kitay-gorod",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6333,
+          55.7553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кожуховская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кожуховская",
+        "name_en": "Kozhukhovskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6851,
+          55.7074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Коломенская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Коломенская",
+        "name_en": "Kolomenskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6638,
+          55.6785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Коммунарка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Коммунарка",
+        "name_en": "Kommunarka",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4696,
+          55.5605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Комсомольская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Комсомольская",
+        "name_en": "Komsomolskaya",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6562,
+          55.7753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Комсомольская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Комсомольская",
+        "name_en": "Komsomolskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6549,
+          55.7748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Коньково",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Коньково",
+        "name_en": "Konkovo",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5188,
+          55.6333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Коптево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Коптево",
+        "name_en": "Koptevo",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5203,
+          55.8397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Косино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Косино",
+        "name_en": "Kosino",
+        "line_uid": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.847777,
+          55.704166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Котельники",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Котельники",
+        "name_en": "Kotelniki",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8582,
+          55.6743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Красногвардейская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Красногвардейская",
+        "name_en": "Krasnogvardeyskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7444,
+          55.6137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Краснопресненская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Краснопресненская",
+        "name_en": "Krasnopresnenskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5774,
+          55.7613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Красносельская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Красносельская",
+        "name_en": "Krasnoselskaya",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6673,
+          55.7801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Красные ворота",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Красные ворота",
+        "name_en": "Krasnye Vorota",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6487,
+          55.769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Крестьянская застава",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Крестьянская застава",
+        "name_en": "Krestyanskaya Zastava",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6673,
+          55.7331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кропоткинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кропоткинская",
+        "name_en": "Kropotkinskaya",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6037,
+          55.7453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Крылатское",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Крылатское",
+        "name_en": "Krylatskoye",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4081,
+          55.7567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Крымская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Крымская",
+        "name_en": "Krymskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6042,
+          55.6904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кузнецкий мост",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кузнецкий мост",
+        "name_en": "Kuznetsky Most",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6259,
+          55.7606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кузьминки",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кузьминки",
+        "name_en": "Kuzminki",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7656,
+          55.7056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кунцевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кунцевская",
+        "name_en": "Kuntsevskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4459,
+          55.7307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Курская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Курская",
+        "name_en": "Kurskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6577,
+          55.7576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Курская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Курская",
+        "name_en": "Kurskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6595,
+          55.757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кутузовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кутузовская",
+        "name_en": "Kutuzovskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5344,
+          55.7399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Кутузовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Кутузовская",
+        "name_en": "Kutuzovskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5344,
+          55.7396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ленинский проспект",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ленинский проспект",
+        "name_en": "Leninsky Prospekt",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5861,
+          55.7077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Лермонтовский проспект",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Лермонтовский проспект",
+        "name_en": "Lermontovsky Prospekt",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8525,
+          55.7013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Лесопарковая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Лесопарковая",
+        "name_en": "Lesoparkovaya",
+        "line_uid": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5769,
+          55.5821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Лефортово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Лефортово",
+        "name_en": "Lefortovo",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.702777,
+          55.764444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Лихоборы",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Лихоборы",
+        "name_en": "Likhobory",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5511,
+          55.8472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Локомотив",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Локомотив",
+        "name_en": "Lokomotiv",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7459,
+          55.8039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ломоносовский проспект",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ломоносовский проспект",
+        "name_en": "Lomonosovsky Prospekt",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5156,
+          55.7069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Лубянка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Лубянка",
+        "name_en": "Lubyanka",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6272,
+          55.7597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Лужники",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Лужники",
+        "name_en": "Luzhniki",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5605,
+          55.721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Лухмановская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Лухмановская",
+        "name_en": "Lukhmanovskaya",
+        "line_uid": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9004,
+          55.7085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Люблино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Люблино",
+        "name_en": "Lyublino",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7618,
+          55.6758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Марксистская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Марксистская",
+        "name_en": "Marksistskaya",
+        "line_uid": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6543,
+          55.7411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Марьина Роща",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Марьина Роща",
+        "name_en": "Maryina Roshcha",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6162,
+          55.7954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Марьино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Марьино",
+        "name_en": "Maryino",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7431,
+          55.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Маяковская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Маяковская",
+        "name_en": "Mayakovskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5958,
+          55.7701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Медведково",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Медведково",
+        "name_en": "Medvedkovo",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6613,
+          55.8872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Международная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Международная",
+        "name_en": "Mezhdunarodnaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5339,
+          55.7483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Менделеевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Менделеевская",
+        "name_en": "Mendeleyevskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6011,
+          55.781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Минская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Минская",
+        "name_en": "Minskaya",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.497,
+          55.7246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Митино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Митино",
+        "name_en": "Mitino",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3622,
+          55.8457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Мичуринский проспект",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Мичуринский проспект",
+        "name_en": "Michurinsky Prospekt",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.485,
+          55.689444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Молодёжная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Молодёжная",
+        "name_en": "Molodyozhnaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4168,
+          55.7408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Мякинино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Мякинино",
+        "name_en": "Myakinino",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3852,
+          55.8252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Нагатинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Нагатинская",
+        "name_en": "Nagatinskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6224,
+          55.683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Нагорная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Нагорная",
+        "name_en": "Nagornaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6104,
+          55.6724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Нахимовский проспект",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Нахимовский проспект",
+        "name_en": "Nakhimovsky Prospekt",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6055,
+          55.6627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Некрасовка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Некрасовка",
+        "name_en": "Nekrasovka",
+        "line_uid": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.926388,
+          55.703611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Нижегородская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Нижегородская",
+        "name_en": "Nizhegorodskaya",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.728611,
+          55.7325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Нижегородская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Нижегородская",
+        "name_en": "Nizhegorodskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7281,
+          55.7321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новогиреево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новогиреево",
+        "name_en": "Novogireyevo",
+        "line_uid": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8166,
+          55.7517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новокосино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новокосино",
+        "name_en": "Novokosino",
+        "line_uid": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8638,
+          55.7451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новокузнецкая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новокузнецкая",
+        "name_en": "Novokuznetskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6295,
+          55.7415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новопеределкино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новопеределкино",
+        "name_en": "Novoperedelkino",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3552,
+          55.6396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новослободская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новослободская",
+        "name_en": "Novoslobodskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6028,
+          55.7799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новохохловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новохохловская",
+        "name_en": "Novokhokhlovskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7173,
+          55.7243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новоясеневская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новоясеневская",
+        "name_en": "Novoyasenevskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5541,
+          55.601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Новые Черёмушки",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Новые Черёмушки",
+        "name_en": "Novye Cheryomushki",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5544,
+          55.6702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Озёрная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Озёрная",
+        "name_en": "Ozyornaya",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.449525,
+          55.670448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Окружная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Окружная",
+        "name_en": "Okruzhnaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.57425,
+          55.846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Окружная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Окружная",
+        "name_en": "Okruzhnaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5711,
+          55.8489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Окская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Окская",
+        "name_en": "Okskaya",
+        "line_uid": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.781666,
+          55.718611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Октябрьская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Октябрьская",
+        "name_en": "Oktyabrskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6091,
+          55.7297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Октябрьская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Октябрьская",
+        "name_en": "Oktyabrskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6112,
+          55.7306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Октябрьское поле",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Октябрьское поле",
+        "name_en": "Oktyabrskoye Polye",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4935,
+          55.7935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Орехово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Орехово",
+        "name_en": "Orekhovo",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6949,
+          55.6132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Отрадное",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Отрадное",
+        "name_en": "Otradnoye",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6047,
+          55.8633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Охотный Ряд",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Охотный Ряд",
+        "name_en": "Okhotny Ryad",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6166,
+          55.7577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Павелецкая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Павелецкая",
+        "name_en": "Paveletskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6377,
+          55.7305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Павелецкая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Павелецкая",
+        "name_en": "Paveletskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6379,
+          55.7318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Панфиловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Панфиловская",
+        "name_en": "Panfilovskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4988,
+          55.7991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Парк Победы",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Парк Победы",
+        "name_en": "Park Pobedy",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5182,
+          55.7362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Парк культуры",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Парк культуры",
+        "name_en": "Park Kultury",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5943,
+          55.7356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Парк культуры",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Парк культуры",
+        "name_en": "Park Kultury",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5915,
+          55.7357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Партизанская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Партизанская",
+        "name_en": "Partizanskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7506,
+          55.7886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Первомайская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Первомайская",
+        "name_en": "Pervomayskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7993,
+          55.7948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Перово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Перово",
+        "name_en": "Perovo",
+        "line_uid": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7866,
+          55.7511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Петровский парк",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Петровский парк",
+        "name_en": "Petrovsky Park",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5578,
+          55.7925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Петровский парк",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Петровский парк",
+        "name_en": "Petrovsky Park",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5571,
+          55.7918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Петровско-Разумовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Петровско-Разумовская",
+        "name_en": "Petrovsko-Razumovskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5745,
+          55.8351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Печатники",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Печатники",
+        "name_en": "Pechatniki",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.727,
+          55.6934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Пионерская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Пионерская",
+        "name_en": "Pionerskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4671,
+          55.736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Планерная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Планерная",
+        "name_en": "Planernaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4364,
+          55.8607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Площадь Гагарина",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Площадь Гагарина",
+        "name_en": "Ploshchad Gagarina",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5858,
+          55.7071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Площадь Ильича",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Площадь Ильича",
+        "name_en": "Ploshchad Ilyicha",
+        "line_uid": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6824,
+          55.7472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Площадь Революции",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Площадь Революции",
+        "name_en": "Ploshchad Revolyutsii",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6216,
+          55.7566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Полежаевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Полежаевская",
+        "name_en": "Polezhayevskaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5192,
+          55.7775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Полянка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Полянка",
+        "name_en": "Polyanka",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.618,
+          55.7379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Пражская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Пражская",
+        "name_en": "Prazhskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6044,
+          55.6124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Преображенская площадь",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Преображенская площадь",
+        "name_en": "Preobrazhenskaya Ploshchad",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7151,
+          55.7963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Пролетарская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Пролетарская",
+        "name_en": "Proletarskaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6659,
+          55.7319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Проспект Вернадского",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Проспект Вернадского",
+        "name_en": "Prospekt Vernadskogo",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.506,
+          55.6771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Проспект Мира",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Проспект Мира",
+        "name_en": "Prospekt Mira",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6318,
+          55.7798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Проспект Мира",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Проспект Мира",
+        "name_en": "Prospekt Mira",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6318,
+          55.7812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Профсоюзная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Профсоюзная",
+        "name_en": "Profsoyuznaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5627,
+          55.678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Пушкинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Пушкинская",
+        "name_en": "Pushkinskaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6079,
+          55.765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Пятницкое шоссе",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Пятницкое шоссе",
+        "name_en": "Pyatnitskoye Shosse",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3544,
+          55.8563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Раменки",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Раменки",
+        "name_en": "Ramenki",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4984,
+          55.6975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Рассказовка",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Рассказовка",
+        "name_en": "Rasskazovka",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3347,
+          55.6339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Речной вокзал",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Речной вокзал",
+        "name_en": "Rechnoy Vokzal",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4761,
+          55.8549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Рижская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Рижская",
+        "name_en": "Rizhskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6362,
+          55.7936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Римская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Римская",
+        "name_en": "Rimskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6819,
+          55.7463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ростокино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ростокино",
+        "name_en": "Rostokino",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6676,
+          55.8395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Румянцево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Румянцево",
+        "name_en": "Rumyantsevo",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4419,
+          55.633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Рязанский проспект",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Рязанский проспект",
+        "name_en": "Ryazansky Prospekt",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7933,
+          55.717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Савёловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Савёловская",
+        "name_en": "Savyolovskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5885,
+          55.7927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Савёловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Савёловская",
+        "name_en": "Savyolovskaya",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.587,
+          55.7934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Саларьево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Саларьево",
+        "name_en": "Salaryevo",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.424,
+          55.6227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Свиблово",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Свиблово",
+        "name_en": "Sviblovo",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6527,
+          55.8552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Севастопольская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Севастопольская",
+        "name_en": "Sevastopolskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5984,
+          55.6524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Селигерская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Селигерская",
+        "name_en": "Seligerskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.548333,
+          55.865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Семёновская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Семёновская",
+        "name_en": "Semyonovskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7208,
+          55.7833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Серпуховская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Серпуховская",
+        "name_en": "Serpukhovskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6246,
+          55.728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Славянский бульвар",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Славянский бульвар",
+        "name_en": "Slavyansky Bulvar",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4706,
+          55.7296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Смоленская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Смоленская",
+        "name_en": "Smolenskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5823,
+          55.7474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Смоленская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Смоленская",
+        "name_en": "Smolenskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5825,
+          55.7488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Сокол",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Сокол",
+        "name_en": "Sokol",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5153,
+          55.8051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Соколиная Гора",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Соколиная Гора",
+        "name_en": "Sokolinaya Gora",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7451,
+          55.7714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Сокольники",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Сокольники",
+        "name_en": "Sokolniki",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6802,
+          55.7888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Солнцево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Солнцево",
+        "name_en": "Solntsevo",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3909,
+          55.6493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Спартак",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Спартак",
+        "name_en": "Spartak",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4352,
+          55.8182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Спортивная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Спортивная",
+        "name_en": "Sportivnaya",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5639,
+          55.7233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Сретенский бульвар",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Сретенский бульвар",
+        "name_en": "Sretensky Bulvar",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6392,
+          55.7668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Стахановская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Стахановская",
+        "name_en": "Stakhanovskaya",
+        "line_uid": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.761944,
+          55.725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Стрешнево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Стрешнево",
+        "name_en": "Streshnevo",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.487,
+          55.8137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Строгино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Строгино",
+        "name_en": "Strogino",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4031,
+          55.8038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Студенческая",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Студенческая",
+        "name_en": "Studencheskaya",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5483,
+          55.7388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Суворовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Суворовская",
+        "name_en": "Suvorovskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6204,
+          55.7802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Сухаревская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Сухаревская",
+        "name_en": "Sukharevskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6319,
+          55.7733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Сходненская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Сходненская",
+        "name_en": "Skhodnenskaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4396,
+          55.8505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Таганская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Таганская",
+        "name_en": "Taganskaya",
+        "line_uid": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6517,
+          55.7418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Таганская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Таганская",
+        "name_en": "Taganskaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6522,
+          55.7402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тверская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тверская",
+        "name_en": "Tverskaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6065,
+          55.7647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Театральная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Театральная",
+        "name_en": "Teatralnaya",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.619,
+          55.7578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Текстильщики",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Текстильщики",
+        "name_en": "Tekstilshchiki",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7316,
+          55.7088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Телецентр",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Телецентр",
+        "name_en": "Teletsentr",
+        "line_uid": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6089,
+          55.8218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Технопарк",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Технопарк",
+        "name_en": "Tekhnopark",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6645,
+          55.6933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тимирязевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тимирязевская",
+        "name_en": "Timiryazevskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5765,
+          55.8176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тимирязевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тимирязевская",
+        "name_en": "Timiryazevskaya",
+        "line_uid": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5789,
+          55.819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Третьяковская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Третьяковская",
+        "name_en": "Tretyakovskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6274,
+          55.7412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тропарёво",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тропарёво",
+        "name_en": "Troparyovo",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4725,
+          55.6459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Трубная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Трубная",
+        "name_en": "Trubnaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.7688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тульская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тульская",
+        "name_en": "Tulskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6229,
+          55.7087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тургеневская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тургеневская",
+        "name_en": "Turgenevskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6374,
+          55.7661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тушинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тушинская",
+        "name_en": "Tushinskaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4368,
+          55.8267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Тёплый стан",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Тёплый стан",
+        "name_en": "Tyoply Stan",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5082,
+          55.6191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Угрешская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Угрешская",
+        "name_en": "Ugreshskaya",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6976,
+          55.7185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ул. Академика Королёва",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ул. Академика Королёва",
+        "name_en": "Ulitsa Akademika Korolyova",
+        "line_uid": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6269,
+          55.8218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ул. Милашенкова",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ул. Милашенкова",
+        "name_en": "Ulitsa Milashenkova",
+        "line_uid": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5911,
+          55.8218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ул. Сергея Эйзенштейна",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ул. Сергея Эйзенштейна",
+        "name_en": "Ulitsa Sergeya Eisensteina",
+        "line_uid": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6449,
+          55.8292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Улица 1905 года",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Улица 1905 года",
+        "name_en": "Ulitsa 1905 Goda",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5613,
+          55.765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Улица академика Янгеля",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Улица академика Янгеля",
+        "name_en": "Ulitsa Akademika Yangelya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6004,
+          55.5949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Улица Горчакова",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Улица Горчакова",
+        "name_en": "Ulitsa Gorchakova",
+        "line_uid": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5308,
+          55.5418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Улица Дмитриевского",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Улица Дмитриевского",
+        "name_en": "Ulitsa Dmitriyevskogo",
+        "line_uid": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.879166,
+          55.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Улица Скобелевская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Улица Скобелевская",
+        "name_en": "Ulitsa Skobelevskaya",
+        "line_uid": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5546,
+          55.5481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Улица Старокачаловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Улица Старокачаловская",
+        "name_en": "Ulitsa Starokachalovskaya",
+        "line_uid": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5767,
+          55.569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Университет",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Университет",
+        "name_en": "Universitet",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5333,
+          55.6926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Филатов Луг",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Филатов Луг",
+        "name_en": "Filatov Lug",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4077,
+          55.6013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Филёвский парк",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Филёвский парк",
+        "name_en": "Filyovsky Park",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4833,
+          55.7396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Фили",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Фили",
+        "name_en": "Fili",
+        "line_uid": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.515,
+          55.746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Фонвизинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Фонвизинская",
+        "name_en": "Fonvizinskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.589967,
+          55.821512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Фрунзенская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Фрунзенская",
+        "name_en": "Frunzenskaya",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5786,
+          55.7267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ховрино",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ховрино",
+        "name_en": "Khovrino",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.482222,
+          55.879167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Хорошёво",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Хорошёво",
+        "name_en": "Khoroshyovo",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5072,
+          55.7772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Хорошёвская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Хорошёвская",
+        "name_en": "Khoroshyovskaya",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5181,
+          55.7766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Хорошёвская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Хорошёвская",
+        "name_en": "Khoroshyovo",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5071,
+          55.7773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "ЦСКА",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "ЦСКА",
+        "name_en": "CSKA",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5333,
+          55.7866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Царицыно",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Царицыно",
+        "name_en": "Tsaritsyno",
+        "line_uid": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6694,
+          55.6214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Цветной бульвар",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Цветной бульвар",
+        "name_en": "Tsvetnoy Bulvar",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6187,
+          55.7708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Черкизовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Черкизовская",
+        "name_en": "Cherkizovskaya",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7448,
+          55.8038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Чертановская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Чертановская",
+        "name_en": "Chertanovskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6067,
+          55.6405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Чеховская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Чеховская",
+        "name_en": "Chekhovskaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6097,
+          55.7644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Чистые пруды",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Чистые пруды",
+        "name_en": "Chistye Prudy",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6388,
+          55.7657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Чкаловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Чкаловская",
+        "name_en": "Chkalovskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6573,
+          55.7565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Шаболовская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Шаболовская",
+        "name_en": "Shabolovskaya",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6083,
+          55.7198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Шелепиха",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Шелепиха",
+        "name_en": "Shelepikha",
+        "line_uid": "8A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.526,
+          55.7567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Шелепиха",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Шелепиха",
+        "name_en": "Shelepikha",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.524,
+          55.7574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Шелепиха",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Шелепиха",
+        "name_en": "Shelepikha",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5263,
+          55.7564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Шипиловская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Шипиловская",
+        "name_en": "Shipilovskaya",
+        "line_uid": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7437,
+          55.6211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Шоссе Энтузиастов",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Шоссе Энтузиастов",
+        "name_en": "Shosse Entuziastov",
+        "line_uid": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.75,
+          55.7576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Шоссе Энтузиастов",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Шоссе Энтузиастов",
+        "name_en": "Shosse Entuziastov",
+        "line_uid": "14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7463,
+          55.7589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Щукинская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Щукинская",
+        "name_en": "Shchukinskaya",
+        "line_uid": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4641,
+          55.8086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Щёлковская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Щёлковская",
+        "name_en": "Shchyolkovskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7986,
+          55.8094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Электрозаводская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Электрозаводская",
+        "name_en": "Elektrozavodskaya",
+        "line_uid": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7037,
+          55.7817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Электрозаводская",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Электрозаводская",
+        "name_en": "Elektrozavodskaya",
+        "line_uid": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.702777,
+          55.780833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Юго-Восточная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Юго-Восточная",
+        "name_en": "Yugo-Vostochnaya",
+        "line_uid": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.818055,
+          55.705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Юго-Западная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Юго-Западная",
+        "name_en": "Yugo-Zapadnaya",
+        "line_uid": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4833,
+          55.6637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Южная",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Южная",
+        "name_en": "Yuzhnaya",
+        "line_uid": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.609,
+          55.6224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "object_id": "Ясенево",
+        "object_type": "metro_station",
+        "source_name": "moscow_metro",
+        "name": "Ясенево",
+        "name_en": "Yasenevo",
+        "line_uid": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5333,
+          55.6063
+        ]
+      }
+    }
+  ]
+}
